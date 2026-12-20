@@ -41,9 +41,8 @@ Step 1:
 
 ## OUTPUT:
 
-<img width="1920" height="1080" alt="Screenshot 2026-11-26 222001" src="https://github.com/user-attachments/assets/76406e51-7872-45b9-bb92-b7f4228c3484" />
-<img width="1920" height="1080" alt="Screenshot 2026-11-26 222141" src="https://github.com/user-attachments/assets/8dcfbcd7-5fbd-4736-860e-7f966bed858a" />
-
+<img width="1600" height="850" alt="image" src="https://github.com/user-attachments/assets/a5310dab-5085-4844-b7ae-296e78866d84" />
+<img width="1028" height="577" alt="image" src="https://github.com/user-attachments/assets/a3a7ac3f-4216-4741-b302-12f7a0971a63" />
 
 
 ## RESULT:
